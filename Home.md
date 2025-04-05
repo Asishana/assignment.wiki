@@ -31,7 +31,7 @@ Deploys a Flask application to AWS ECS using Terraform and a GitHub Actions CI/C
   ```
 4. Build and push docker image:
     ```bash
-    docker build -t your-dockerhub-repo/flask-app:latest ./application
+    docker build -t oseghale1/flask-app:latest ./application
     docker push your-dockerhub-repo/flask-app:latest
     ```
 
@@ -40,9 +40,9 @@ Deploys a Flask application to AWS ECS using Terraform and a GitHub Actions CI/C
         git init
         git add .
         git commit -m "commit message"
-        git push origin master
+        git push origin main
     ```
-6. Push code to the `master` and select the workflow to prompt terraform action to perform.
+6. Push code to the `main` and select the workflow to prompt terraform action to perform.
    ```bash
    Apply
    Destroy
